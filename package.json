@@ -15,7 +15,7 @@
 	},
 	"devDependencies": {
 		"typescript": "7.0.2",
-		"wrangler": "4.158.0",
-		"vitest": "5.1.0"
+		"wrangler": "4.169.0",
+		"vitest": "5.1.2"
 	}
 }
